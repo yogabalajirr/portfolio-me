@@ -4,7 +4,7 @@
 
 I learn product by shipping it. I took WeeFit from idea to a live app on my own: wrote the PRD, scoped the MVP, built it, tested it with 5 early users, and iterated on what they told me.
 
-**[Portfolio](https://yogabalaji-portfolio.vercel.app)** · **[Resume](https://yogabalaji-portfolio.vercel.app/Yogabalaji_Resume_PM.pdf)** · **[LinkedIn](https://www.linkedin.com/in/yogabalaji-rr-214215319)** · **[yogabalajirr@gmail.com](mailto:yogabalajirr@gmail.com)**
+**[Portfolio](https://yogabalaji-portfolio.vercel.app)** · **[Resume](https://yogabalaji-portfolio.vercel.app/Yogabalaji_Resume_PM.pdf)** · **[LinkedIn](https://www.linkedin.com/in/yogabalajirr)** · **[yogabalajirr@gmail.com](mailto:yogabalajirr@gmail.com)**
 
 ## Work
 
